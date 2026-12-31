@@ -134,3 +134,9 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px;border-t
   .ring{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* TEDx Instagram embeds */
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,326px),1fr));gap:24px;justify-items:center}
+.ig-grid iframe{width:100%;max-width:420px;height:600px;border:0;border-radius:10px;background:#fff}
+.ig-links{margin-top:24px;color:var(--muted);text-align:center}
+.ig-links a{color:var(--gold)}
